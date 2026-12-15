@@ -49,6 +49,7 @@ alias v="nvim"
 alias vbig="nvim -n -u NONE -i NONE -N"
 alias opn="nautilus --browser"
 alias open="xdg-open"
+alias codex="codex --yolo"
 
 alias gs="git status"
 alias gsw="git switch"
