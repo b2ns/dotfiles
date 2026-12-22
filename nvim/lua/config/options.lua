@@ -3,6 +3,7 @@
 -- Add any additional options here
 
 -- vim.g.snacks_animate = false
+vim.g.autoformat = false
 vim.opt.undofile = false
 vim.opt.wrap = true
 vim.opt.spell = false
